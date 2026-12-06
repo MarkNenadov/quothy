@@ -1114,4 +1114,13 @@ export const data: Quote[] = [
     },
     tags: ["work", "god", "christian-living"],
   },
+  {
+    id: "50c1fa",
+    quote: "Your talk talks, And your walk talks, But your walk talks more than your talk talks.",
+    book: {
+      author: "Mary Beeke",
+      title: "Teach Them to Work: Building a Positive Work Ethic in Our Children",
+    },
+    tags: ["parenting", "christian-living"],
+  },
 ];
