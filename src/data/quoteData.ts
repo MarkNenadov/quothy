@@ -1065,4 +1065,13 @@ export const data: Quote[] = [
     },
     tags: ["time", "management"],
   },
+  {
+    id: "e49c18",
+    quote: "The Book of Revelation has the most exalted Christology in the New Testament",
+    book: {
+      author: "John R. Yeatts",
+      title: "Revelation: Believers Church Bible Commentary",
+    },
+    tags: ["new-testament", "revelation", "jesus"],
+  },
 ];
