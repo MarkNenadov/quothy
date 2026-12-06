@@ -1104,4 +1104,14 @@ export const data: Quote[] = [
     },
     tags: ["god", "nature", "christian-living"],
   },
+  {
+    id: "e663b5",
+    quote:
+      "Work is a gift of God. He blessed each of us with abilities and talents, which give us joy and fulfillment when they are used in a profitable way. Yes, there is sweat and drudgery, but if we persevere, there are rewards in the end. God has redeemed, or bought back, the good things about work.",
+    book: {
+      author: "Mary Beeke",
+      title: "Teach Them to Work: Building a Positive Work Ethic in Our Children",
+    },
+    tags: ["work", "god", "christian-living"],
+  },
 ];
