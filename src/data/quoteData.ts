@@ -1074,4 +1074,14 @@ export const data: Quote[] = [
     },
     tags: ["new-testament", "revelation", "jesus"],
   },
+  {
+    id: "1c6603",
+    quote:
+      "Asceticism is being “too proud to enjoy the enjoyable” according to J.I. Packer. It is a belief that God is as stingy as we are",
+    book: {
+      author: "Tilly Dillehay",
+      title: "Broken Bread",
+    },
+    tags: ["christian-living", "god", "food"],
+  },
 ];
