@@ -1084,4 +1084,24 @@ export const data: Quote[] = [
     },
     tags: ["christian-living", "god", "food"],
   },
+  {
+    id: "8e5444",
+    quote:
+      "gluttony is not a problem of excessive pleasure. It’s a problem of pleasure that never reaches its fulfillment.",
+    book: {
+      author: "Tilly Dillehay",
+      title: "Broken Bread",
+    },
+    tags: ["food", "sin", "christian-living"],
+  },
+  {
+    id: "2972a2",
+    quote:
+      "The apathetic person is missing something. The apathetic person can’t be a worshiper. And a person who’s apathetic about God’s creation has surely missed some aspect of what it means to love God himself.",
+    book: {
+      author: "Tilly Dillehay",
+      title: "Broken Bread",
+    },
+    tags: ["god", "nature", "christian-living"],
+  },
 ];
