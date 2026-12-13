@@ -1133,4 +1133,13 @@ export const data: Quote[] = [
     },
     tags: ["leisure", "time", "rest"],
   },
+  {
+    id: "9f1e0b",
+    quote: "Jesus is both the subject and the object of the apocalypse, both the revealer and the revealed.",
+    book: {
+      author: "Joseph Mangina",
+      title: "Revelation: Brazos Theological Commentary on the Bible",
+    },
+    tags: ["revelation", "jesus", "new-testament"],
+  },
 ];
