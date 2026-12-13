@@ -1123,4 +1123,14 @@ export const data: Quote[] = [
     },
     tags: ["parenting", "christian-living"],
   },
+  {
+    id: "bf4a51",
+    quote:
+      "Defenders of modern capitalism enjoy pointing out that despite how things might feel, we actually have more leisure time than we did in previous decades...But perhaps one reason we don't experience life that way is that leisure no longer feels very leisurely. Instead, it too often feels like another item on the to-do list.",
+    book: {
+      author: "Oliver Burkeman",
+      title: "Four Thousand Weeks: Time Management for Mortals",
+    },
+    tags: ["leisure", "time", "rest"],
+  },
 ];
