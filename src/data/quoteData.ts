@@ -1142,4 +1142,14 @@ export const data: Quote[] = [
     },
     tags: ["revelation", "jesus", "new-testament"],
   },
+  {
+    id: "46aeb6",
+    quote:
+      "Beyond our urge to race through every obstacle or challenge, in an effort to get it 'dealt with', there's usually the unspoken fantasy that you might one day finally reach the state of having no problems whatsoever... Yet the state of having no problems is obviously never going to arrive. And more to the point, you wouldn't want it to, because a life devoid of problems would contain nothing worth doing, and therefore be meaningless... Once you give up on the unattainable goal of eradicating all your problems, it becomes possible to develop an appreciation for the fact that life just is a process of engaging with problem after problem, giving each one the time it requires--that the presence of problems in your life, in other words, isn't an impediment to a meaningful existence but the very substance of one.",
+    book: {
+      author: "Oliver Burkeman",
+      title: "Four Thousand Weeks: Time Management for Mortals",
+    },
+    tags: ["time", "experience", "problems"],
+  },
 ];
