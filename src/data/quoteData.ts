@@ -1162,4 +1162,14 @@ export const data: Quote[] = [
     },
     tags: ["1960s", "history"],
   },
+  {
+    id: "7532cf",
+    quote:
+      "Whatever the image, the contending forces labored under a cloud of impending doom, or salvation, or both. Everything could be lost, everything could be gained. How is it possible to hazard a strictly political account of even the single apocalyptic year 1968 without casting at least a sidelong look at the surrounding culture of politics? On every side extremity was the commonplace style.",
+    book: {
+      author: "Todd Gitlin",
+      title: "The Sixties: Years of Hope, Days of Rage",
+    },
+    tags: ["1960s", "culture", "history"],
+  },
 ];
