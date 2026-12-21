@@ -1152,4 +1152,14 @@ export const data: Quote[] = [
     },
     tags: ["time", "experience", "problems"],
   },
+  {
+    id: "720a87",
+    quote:
+      "A biography ends with a death; a history of a war with an armistice; a scientific article with a call for more research; a balance sheet with a bottom line; a cautionary tale with a moral. Any finality I can imagine for this book seems false, for I write not just about history but imprisoned within it, enclosed within the aftermaths of the Sixties, trying to peer over the walls.",
+    book: {
+      author: "Todd Gitlin",
+      title: "The Sixties: Years of Hope, Days of Rage",
+    },
+    tags: ["1960s", "history"],
+  },
 ];
