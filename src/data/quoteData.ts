@@ -1172,4 +1172,14 @@ export const data: Quote[] = [
     },
     tags: ["1960s", "culture", "history"],
   },
+  {
+    id: "87b214",
+    quote:
+      "The day will never arrive when you finally have everything under control--when the flood of emails has been contained; when your to-do lists have stopped getting longer; when you're meeting all your obligations at work and in your home life; when nobody's angry with you for missing a deadline or dropping the ball; and when the fully optimized person you've become can turn, at long last, to the things life is really supposed to be about. Let's start by admitting defeat: none of this is ever going to happen.",
+    book: {
+      author: "Oliver Burkeman",
+      title: "Four Thousand Weeks: Time Management for Mortals",
+    },
+    tags: ["time", "work", "failure"],
+  },
 ];
