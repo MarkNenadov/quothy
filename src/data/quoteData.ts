@@ -1182,4 +1182,14 @@ export const data: Quote[] = [
     },
     tags: ["time", "work", "failure"],
   },
+  {
+    id: "a1f270",
+    quote:
+      "The problem with trying to make time for everything that feels important--or just for enough of what feels important--is that you definitely never will. The reason isn't that you haven't yet discovered the right time management tricks or supplied sufficient effort, or that you need to start getting up earlier, or that you're generally useless. It's that the underlying assumption is unwarranted: there's no reason to believe you'll ever feel 'on top of things,' or make time for everything that matters, simply by getting more done.",
+    book: {
+      author: "Oliver Burkeman",
+      title: "Four Thousand Weeks: Time Management for Mortals",
+    },
+    tags: ["time", "management", "work"],
+  },
 ];
