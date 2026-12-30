@@ -1192,4 +1192,14 @@ export const data: Quote[] = [
     },
     tags: ["time", "management", "work"],
   },
+  {
+    id: "632528",
+    quote: "Until we get specific, it always seems like a good idea.",
+    book: {
+      author: "Rob Fitzpatrick",
+      title:
+        "The Mom Test: How to Talk to Customers and Learn If Your Business Is a Good Idea When Everyone Is Lying to You",
+    },
+    tags: ["product-management", "innovation"],
+  },
 ];
